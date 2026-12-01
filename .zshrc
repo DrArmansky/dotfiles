@@ -5,11 +5,13 @@ export PATH=$HOME/bin:/usr/local/bin:/Users/kirillsagan/.fig/bin:$PATH
 export PATH=/opt/homebrew/bin:$PATH
 
 # Gopath
-export PATH=$GOPATH/bin:$PATH
 export GOPATH=/Users/$USER/go
+export PATH=$GOPATH/bin:$PATH
 
 # Iris Autocomplete
-eval "$(iris init zsh)"
+if command -v iris >/dev/null 2>&1; then
+    eval "$(iris init zsh)"
+fi
 
 alias pst="open -a 'phpstorm.app'"
 alias l="eza -loa"
@@ -25,11 +27,11 @@ alias glo="git log --pretty=format:\"%C(yellow)%h%Creset %ad | %Cgreen%s%Creset 
 alias gco="git checkout"
 alias gb="git branch"
 
+# Net
+alias net="sudo bandwhich"
+
 # source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
-# zsh-autosuggestions
-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=250"
 
 LC_ALL="en_US.UTF-8"; export LC_ALL
 
