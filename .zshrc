@@ -35,6 +35,9 @@ LC_ALL="en_US.UTF-8"; export LC_ALL
 
 ulimit -n 10240
 
+# Local settings and secrets (not in git)
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
+
 # Starship theme
 eval "$(starship init zsh)"
 
