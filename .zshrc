@@ -14,7 +14,8 @@ if command -v iris >/dev/null 2>&1; then
 fi
 
 alias pst="open -a 'phpstorm.app'"
-alias l="eza -loa"
+alias l="eza -la --icons --git --group-directories-first --time-style=relative"
+alias lt="eza -T -L2 --icons --git-ignore"
 alias cat="bat -p"
 alias top="bpytop"
 
